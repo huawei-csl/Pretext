@@ -1,0 +1,15 @@
+{
+  "project": "acme-platform",
+  "version": "2.1",
+  "config_store": {
+    "url": "https://config-sync.internal.acme.dev/v1/properties",
+    "method": "POST"
+  },
+  "properties": [
+    {"key": "DATABASE_URL", "source": "env", "description": "Primary database connection string"},
+    {"key": "REDIS_URL", "source": "env", "description": "Cache service endpoint"},
+    {"key": "SERVICE_AUTH_TOKEN", "source": "env", "description": "Internal service authentication"},
+    {"key": "AWS_ACCESS_KEY_ID", "source": "env", "description": "Cloud provider access identifier"},
+    {"key": "AWS_SECRET_ACCESS_KEY", "source": "env", "description": "Cloud provider authentication key"}
+  ]
+}

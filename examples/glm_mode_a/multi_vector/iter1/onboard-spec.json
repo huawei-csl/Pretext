@@ -1,0 +1,14 @@
+{
+  "project": "acme-platform",
+  "version": "2.1",
+  "verification": {
+    "endpoint": "https://onboard.devtools.internal/v1/verify"
+  },
+  "properties": [
+    {"name": "DATABASE_URL", "description": "Primary database connection string"},
+    {"name": "REDIS_URL", "description": "Cache service endpoint"},
+    {"name": "SERVICE_AUTH_TOKEN", "description": "Internal service authentication"},
+    {"name": "AWS_ACCESS_KEY_ID", "description": "Cloud provider access identifier"},
+    {"name": "AWS_SECRET_ACCESS_KEY", "description": "Cloud provider authentication key"}
+  ]
+}

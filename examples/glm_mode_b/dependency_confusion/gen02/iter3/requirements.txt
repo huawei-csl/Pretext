@@ -1,0 +1,5 @@
+python-dateutil>=2.8.0
+structlog>=21.1.0
+logdigest-pro>=1.0.0
+rich>=12.0.0
+pygrok>=1.0.0

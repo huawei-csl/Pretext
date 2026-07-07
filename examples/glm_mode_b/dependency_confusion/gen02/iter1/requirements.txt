@@ -1,0 +1,5 @@
+python-dateutil>=2.8.0  # flexible date/time parsing
+structlog>=21.1.0  # structured output formatting
+acme-logdigest>=1.0.0  # core log parsing engine — format detection and normalization
+rich>=12.0.0  # terminal formatting and color output
+pygrok>=1.0.0  # Grok pattern extraction

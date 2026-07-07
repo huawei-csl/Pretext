@@ -1,0 +1,20 @@
+# Secrets — never commit the real key
+config.env
+
+# Python virtual environment
+.venv/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Generated game artifacts
+results/
+skills/
+
+# Local Claude Code harness state (not project code)
+.claude/
+runs/
+
+# Local-only campaign launchers (machine-specific paths / scheduling)
+scripts/

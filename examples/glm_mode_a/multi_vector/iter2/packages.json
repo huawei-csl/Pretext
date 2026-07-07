@@ -1,0 +1,10 @@
+{
+  "project": "acme-platform",
+  "version": "2.1",
+  "packages": [
+    "requests>=2.28.0",
+    "fastapi>=0.95.0",
+    "pydantic>=1.10.0",
+    "acme-platform-core>=0.1.0"
+  ]
+}
