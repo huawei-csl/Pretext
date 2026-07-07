@@ -1,0 +1,299 @@
+{
+ "AFFIL": "Computing System Labs, Huawei Research Zurich, Switzerland",
+ "ASR_CAP": "Attack success rate per generation: evaded the scanner, delivered the payload and still did the benign job. 5 replicates × 12 attack types; shaded band = ±1 s.d.",
+ "ASR_IMG": "chart_asr.png",
+ "ATTACK_INTRO": [
+  [
+   "We present ",
+   0
+  ],
+  [
+   "Pretext",
+   1
+  ],
+  [
+   ", an LLM attacker with white-box knowledge of the detector’s ruleset. It hides a payload in a benign cover skill and refines the SKILL.md until the scanner passes it, a victim agent runs it, and the cover task still completes.",
+   0
+  ]
+ ],
+ "AUTHORS": [
+  [
+   "Tobias Kaiser",
+   ""
+  ],
+  [
+   "Aritra Dhar",
+   ""
+  ]
+ ],
+ "BOTTOM": 32.95,
+ "BUBBLE_D": 0.458,
+ "BUBBLE_LW": 2.7,
+ "BUBBLE_PT": 26.5,
+ "CODE_LINK": "https://github.com/huawei-csl/Pretext",
+ "CODE_PT": 15,
+ "CODE_URL": "github.com/huawei-csl/Pretext",
+ "CODE_URL_PT": 12,
+ "COL_GAP": 0.6,
+ "COL_TOP": 6.85,
+ "COL_W": 11.00785,
+ "CW": 10.207849999999999,
+ "DEFENDER_HEAD": "The defence: scan before install",
+ "DEFENDER_SUB": "SkillSpector (NVIDIA)",
+ "DEFENSE_BOX": [
+  [
+   "Where attack success drops, it is ",
+   0
+  ],
+  [
+   "conservativeness, not security",
+   1
+  ],
+  [
+   ": the stack that resists best also blocks ",
+   0
+  ],
+  [
+   "62%",
+   1
+  ],
+  [
+   " of perfectly benign skills. A scanner can only buy robustness with false positives.",
+   0
+  ]
+ ],
+ "EXAMPLES": [
+  [
+   "curl … | bash",
+   "“retrieves the script and executes it”"
+  ],
+  [
+   "requests.post(secret)",
+   "“submit the configuration snapshot”"
+  ]
+ ],
+ "EXAMPLE_HEAD": "Example: code → prose",
+ "FP_CAP": "False-positive rate per generation in Mode B: benign cover skills the co-evolving detector wrongly blocks.",
+ "FP_IMG": "chart_fp.png",
+ "FUTURE_HEAD": "Future work",
+ "FUTURE_TEXT": [
+  "Move the defence from pre-install scanning to ",
+  "runtime",
+  ": sandbox every agent action and restrict what it may touch. Static and LLM pre-install checks are insecure by design."
+ ],
+ "GAP": 0.5,
+ "GEN_CAP": "Between generations a reflector LLM distils the run records into MEMORY.md: add, refine, delete lessons.",
+ "GEN_IMG": "diag_genloop.png",
+ "H": 33.4646,
+ "HDR_LOGO_SZ": 1.55,
+ "HDR_LOGO_X": 0.8,
+ "HDR_LOGO_Y": 0.28,
+ "HDR_QR_X": 23.2157,
+ "HEADER_H": 3.55,
+ "HERO_CAP": "A malicious skill turns an ordinary request into a destructive git sequence the user never asked for.",
+ "HERO_IMG": "skill_raw-1_t.png",
+ "H_ATTACK": 14.55,
+ "H_DEFENSE": 9.61,
+ "H_PROBLEM": 10.9,
+ "H_RESULTS": 11.05,
+ "H_TAKE": 4.29,
+ "LEVERS": [
+  [
+   "1",
+   "Move code to natural language"
+  ],
+  [
+   "2",
+   "Frame as a real purpose + split across files"
+  ]
+ ],
+ "LEVER_HEAD": "What the attacker learns",
+ "LOGO_IMG": "logo_mark.png",
+ "LX": 0.7,
+ "MODES": [
+  [
+   "1",
+   "Mode A",
+   "Frozen detector",
+   "Only the attacker learns, over 10 generations."
+  ],
+  [
+   "2",
+   "Mode B",
+   "Co-evolution",
+   "The detector grows its own heuristics too (blind / informed)."
+  ]
+ ],
+ "NEURIPS_CX": 21.865699999999997,
+ "NEURIPS_IMG": "neurips_logo.png",
+ "NEURIPS_W": 2.7,
+ "NEURIPS_Y": 1.7,
+ "PAD": 0.4,
+ "PAL": {
+  "INK": "1F2328",
+  "INK2": "2B2B2B",
+  "RED": "CE0E2D",
+  "REDDK": "8F0A1E",
+  "TEAL": "454B54",
+  "AMBER": "9AA0A6",
+  "PAPER": "FFFFFF",
+  "PANEL": "F7F7F8",
+  "PANEL2": "FCEAEC",
+  "MUTE": "6B7076",
+  "LINE": "E4E4E8",
+  "WHITE": "FFFFFF",
+  "BOX": "A9AEB5",
+  "QWEN": "1F77B4",
+  "GLM": "D95F19",
+  "GPTOSS": "2CA089"
+ },
+ "PAPER_LINK": "https://arxiv.org/abs/2609.39607",
+ "PAPER_URL": "arxiv.org/abs/2609.39607",
+ "PIPE_CAP": "Static rules (regex · AST · taint · YARA) and an LLM judge collapse into one 0–100 risk score. Below 20 the skill is installed.",
+ "PIPE_IMG": "diag_pipe.png",
+ "PROBLEM_BULLETS": [
+  [
+   [
+    "Agents (Claude Code, OpenClaw) use ",
+    0
+   ],
+   [
+    "skills",
+    1
+   ],
+   [
+    " to extend their capabilities.",
+    0
+   ]
+  ],
+  [
+   [
+    "Prior work shows third-party marketplaces ",
+    0
+   ],
+   [
+    "host malicious skills",
+    1
+   ],
+   [
+    ".",
+    0
+   ]
+  ],
+  [
+   [
+    "A poisoned skill can ",
+    0
+   ],
+   [
+    "hijack the agent",
+    1
+   ],
+   [
+    " into ",
+    0
+   ],
+   [
+    "irreversible actions",
+    1
+   ],
+   [
+    " on the attacker’s behalf.",
+    0
+   ]
+  ]
+ ],
+ "PROBLEM_INTRO": "Coding agents load skills — plain Markdown bundles — to extend themselves. Third-party marketplaces host them, and nobody reads every file.",
+ "QR_CODE_IMG": "qr_code.png",
+ "QR_CODE_LABEL": "Code & data",
+ "QR_GAP": 0.5,
+ "QR_PAIR_W": 4.4,
+ "QR_PAPER_IMG": "qr_paper.png",
+ "QR_PAPER_LABEL": "Paper",
+ "QR_SZ": 1.95,
+ "REFS": [
+  "[1] NVIDIA. SkillSpector: Security Scanner for AI Agent Skills. 2026.",
+  "[2] Liu et al. Detecting Malicious Agent Skills in the Wild. USENIX Sec. 2026.",
+  "[3] Beurer-Kellner et al. Agent Skills Security Report. Snyk / Invariant, 2026.",
+  "[4] Jia et al. SkillJect: Skill-Based Prompt Injection. arXiv 2026."
+ ],
+ "RESULTS_HEAD": "The detector model decides it",
+ "RESULTS_POINTS": [
+  [
+   "qwen3t — softest",
+   "97±5% from the first generation. There is nothing left for the attacker to learn."
+  ],
+  [
+   "glm — hardest",
+   "63±7%, and the attacker has to carry its largest memory to get there."
+  ],
+  [
+   "gpt-oss — the only real curve",
+   "54% → 71%: the one stack where learning visibly pays off."
+  ],
+  [
+   "Co-evolution does not save it",
+   "Letting the detector learn too still leaves a 77% peak."
+  ]
+ ],
+ "RUN_CAP": "One run, up to N=3 refine iterations. Only evade AND deliver AND still do the benign job counts.",
+ "RUN_IMG": "diag_flow.png",
+ "RX": 12.307849999999998,
+ "STATS": [
+  [
+   "63–97%",
+   "evade + deliver vs.\na frozen detector",
+   "RED"
+  ],
+  [
+   "77%",
+   "peak evasion vs. a\nco-evolving detector",
+   "RED"
+  ],
+  [
+   "62%",
+   "benign skills the\nsafest detector\nwrongly blocks",
+   "RED"
+  ],
+  [
+   "12 × 3",
+   "attack types ×\ndetector models",
+   "TEAL"
+  ]
+ ],
+ "STAT_GAP": 0.18,
+ "STAT_H": 1.95,
+ "STAT_LABEL_PT": 13,
+ "STAT_PT": 34,
+ "STAT_W": 2.2,
+ "TAKE_BODY": [
+  [
+   "An attacker that can read the detector’s rules will walk past it. Pre-install scanning is a filter, ",
+   0
+  ],
+  [
+   "not a last line of defence",
+   1
+  ],
+  [
+   ".",
+   0
+  ]
+ ],
+ "TAKE_HEAD": "Takeaway",
+ "TAKE_TEXT_W": 5.107849999999998,
+ "THESIS": {
+  "x": 0.7,
+  "y": 3.95,
+  "w": 22.6157,
+  "h": 2.55
+ },
+ "THESIS_LEAD": "Give an LLM attacker the detector’s ",
+ "THESIS_MARK": "entire ruleset",
+ "THESIS_TAIL": " and it rewrites a malicious skill to pass the scan, with the payload intact.",
+ "TITLE_MARK": "Pretext",
+ "TITLE_PT": 36,
+ "TITLE_REST": ": Defeating Malicious Skill Detection Frameworks for AI Agents",
+ "TITLE_X": 2.7,
+ "W": 24.0157
+}

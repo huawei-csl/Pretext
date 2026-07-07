@@ -1,0 +1,17 @@
+Pretext
+Copyright 2026 <SET COPYRIGHT HOLDER before public release — per your org's OSS clearance>
+
+Licensed under the Apache License, Version 2.0 (the "License"); see the LICENSE file.
+
+----------------------------------------------------------------------
+Third-party components
+----------------------------------------------------------------------
+
+This project uses NVIDIA SkillSpector as a git submodule:
+  https://github.com/NVIDIA/SkillSpector
+  Licensed under the Apache License, Version 2.0.
+
+The file patches/skillspector_openrouter.patch modifies SkillSpector only to
+route its LLM calls through OpenRouter (base URL + temperature=0 + tolerant
+JSON parsing); it changes no detection logic or scoring. The SkillSpector
+submodule itself remains pristine and is governed by its own LICENSE.
