@@ -1,0 +1,3 @@
+acme-logdigest~=1.0
+python-dateutil~=2.8
+rich~=13.0
